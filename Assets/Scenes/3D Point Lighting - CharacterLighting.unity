@@ -424,7 +424,7 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 5
-  m_Range: 8.153925
+  m_Range: 19.568727
   m_SpotAngle: 60.8484
   m_InnerSpotAngle: 51.565174
   m_CookieSize: 10
@@ -721,10 +721,10 @@ Light:
   serializedVersion: 11
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 7
-  m_Range: 7.8881307
-  m_SpotAngle: 27.503038
-  m_InnerSpotAngle: 25.628174
+  m_Intensity: 8
+  m_Range: 15.366805
+  m_SpotAngle: 51.753338
+  m_InnerSpotAngle: 45.51743
   m_CookieSize: 10
   m_Shadows:
     m_Type: 2
@@ -783,13 +783,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1037358908}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.08481796, y: 0.88800806, z: -0.16705689, w: 0.41992813}
-  m_LocalPosition: {x: -4.27, y: 5.73, z: 3.33}
+  m_LocalRotation: {x: 0.15633313, y: 0.85275483, z: -0.3744344, w: 0.32888904}
+  m_LocalPosition: {x: -3.466, y: 7.44, z: 3.97}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 21.588, y: 129.504, z: 0.637}
+  m_LocalEulerAnglesHint: {x: 47.854, y: 138.589, z: 1.736}
 --- !u!1 &1173725575
 GameObject:
   m_ObjectHideFlags: 0
@@ -874,9 +874,9 @@ Light:
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 2
-  m_Range: 8.384846
-  m_SpotAngle: 60.340446
-  m_InnerSpotAngle: 41.061287
+  m_Range: 17.636211
+  m_SpotAngle: 69.57063
+  m_InnerSpotAngle: 58.60202
   m_CookieSize: 10
   m_Shadows:
     m_Type: 2
@@ -935,13 +935,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1371430727}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.1345546, y: -0.45896062, z: -0.06583145, w: 0.8757377}
+  m_LocalRotation: {x: 0.05804437, y: -0.4659592, z: 0.010521412, w: 0.8828376}
   m_LocalPosition: {x: 4.92, y: 4.2361317, z: -3.2827573}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 10.093, y: -56.562, z: -14.038}
+  m_LocalEulerAnglesHint: {x: 6.447, y: -55.765, z: -2.048}
 --- !u!1 &1410211393
 GameObject:
   m_ObjectHideFlags: 0
